@@ -1,0 +1,56 @@
+{
+  "name": "canvas-mcp",
+  "version": "3.0.1",
+  "description": "Canvas LMS MCP server for Claude, Codex, Cursor and any MCP client: assignments, rubrics, files, grades and Panopto lecture transcripts and AI summaries at any university. No API token: sign in with your school login.",
+  "type": "module",
+  "bin": {
+    "canvas-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "session.js",
+    "update.js",
+    "uninstall.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "login": "node -e \"import('./session.js').then(m=>m.login()).then(console.log).then(()=>process.exit(0))\"",
+    "smoke": "node test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "canvas",
+    "canvas-lms",
+    "instructure",
+    "panopto",
+    "lecture-recordings",
+    "lms",
+    "education",
+    "students",
+    "university",
+    "claude",
+    "codex",
+    "cursor",
+    "ai-assistant"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foekey/canvas-mcp.git"
+  },
+  "homepage": "https://github.com/foekey/canvas-mcp#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "mammoth": "^1.13.0",
+    "playwright-core": "^1.65.1",
+    "unpdf": "^2.2.3",
+    "zod": "^4.6.7"
+  }
+}
